@@ -1,0 +1,16 @@
+# Secrets / local config
+.env
+.env copy
+
+# Nested source repos (pulled as Docker images, not needed in this repo)
+chat21-web-widget/
+dashboard/
+design-studio/
+tiledesk-server/
+
+# Local runtime data
+qdrant_storage/
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
